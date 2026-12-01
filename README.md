@@ -1,89 +1,69 @@
-
 # 🚀 SPACE WARS
 
-A Java-based 2D space shooter game built with Jaylib.
+**A Java-based 2D arcade space shooter built with Jaylib 6.2.0.**
 
-SPACE WARS is an arcade-style space shooter where players fight enemies, face bosses, unlock ships, collect power-ups, and progress through increasingly challenging stages.
-
----
-
-## 🎮 Features
-
-- Player registration and login system
-- Multiple playable spacecraft
-- Ship shop and equipment system
-- Enemy waves and boss battles
-- Stage and progression system
-- Power-ups and combat upgrades
-- Player score and rewards
-- Leaderboard system
-- Settings and game menu
-- Fullscreen gameplay
+Fight waves of enemies, battle powerful bosses, unlock spacecraft, collect rewards, and survive increasingly challenging stages in SPACE WARS.
 
 ---
 
-## 🕹️ Controls
+## 🎮 About the Game
 
-| Key | Action |
-|---|---|
-| W / A / S / D | Move |
-| Arrow Keys | Move |
-| Space | Shoot |
-| ESC | Pause / Menu |
-| F11 | Toggle Fullscreen |
+SPACE WARS is a 2D arcade space shooter where players fight enemies, defeat bosses, upgrade their spacecraft, and progress through different stages. The game features progression mechanics, rewards, and various gameplay systems designed to make each run more challenging.
 
-> Controls may vary depending on the current game configuration.
+## ✨ Features
 
----
+- 🚀 **Multiple Spacecraft** – Unlock, purchase, and equip different spacecraft.
+- 👾 **Enemy Battles** – Fight different enemies with varying behaviors.
+- 💀 **Boss Battles** – Face powerful bosses as you progress.
+- 📈 **Progression System** – Advance through levels and stages.
+- ⚡ **Power-Ups** – Collect power-ups to improve your gameplay.
+- 🛒 **Spacecraft Shop** – Unlock and purchase spacecraft.
+- 🏆 **Leaderboard** – Compete through your game scores.
+- 🎁 **Daily Rewards** – Claim rewards and progress.
+- 🎯 **Missions** – Complete objectives.
+- 🔊 **Sound Effects** – Audio feedback for gameplay events.
+- ⏸️ **Pause & Settings** – Manage your gameplay and preferences.
 
-## 🛠️ Technologies Used
+## 🖥️ Technologies Used
 
 - Java
 - Jaylib 6.2.0
 - Visual Studio Code
-- Windows
 
----
+## 📷 Screenshots
+
+<!-- Add your screenshots here using the actual filenames inside your screenshots folder -->
+
+## ▶️ How to Run
+
+1. Download or clone this repository.
+2. Make sure Java JDK is installed.
+3. Open the project folder in Visual Studio Code.
+4. Run the provided `run.bat` file or use the project's build and run scripts.
 
 ## 📁 Project Structure
 
 ```text
 SPACE-WARS/
-├── src/
+├── .vscode/
 ├── assets/
 ├── lib/
-├── run.bat
-├── build.bat
+├── screenshots/
+├── src/
 ├── .gitignore
-└── README.md
+├── README.md
+├── build.bat
+└── run.bat
 ```
-
----
-
-## ▶️ How to Run
-
-1. Install Java JDK.
-2. Download or clone this repository.
-3. Make sure the Jaylib library is available in the `lib` folder.
-4. Open the project folder.
-5. Run `run.bat`.
-
----
-
-## 📸 Screenshots
-
-Screenshots of the game will be added here.
-
----
 
 ## 👨‍💻 Developer
 
-RASSEL L. BIOC
-
----
+RASSEL LATORRE BIOC
 
 ## 📌 Project Status
 
-Currently under development. Features, gameplay mechanics, graphics, and performance optimizations may continue to evolve.
+**Ongoing Development**
 
 ---
+
+*Explore the galaxy. Fight. Survive. Conquer.*
