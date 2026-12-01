@@ -1,0 +1,26 @@
+
+# Java compiled files
+*.class
+
+# Build output
+bin/
+out/
+build/
+
+# IDE files
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local user database - review before uploading
+players.txt
+users.txt
+accounts.txt
+  

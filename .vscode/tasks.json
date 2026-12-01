@@ -1,0 +1,39 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run SPACE WARS",
+      "type": "shell",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "run.bat"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$javac",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Build only (no game window)",
+      "type": "shell",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "build.bat"
+      ],
+      "problemMatcher": "$javac",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
+    }
+  ]
+}
