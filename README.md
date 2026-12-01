@@ -32,7 +32,18 @@ SPACE WARS is a 2D arcade space shooter where players fight enemies, defeat boss
 
 ## 📷 Screenshots
 
-<!-- Add your screenshots here using the actual filenames inside your screenshots folder -->
+### Main Menu
+![Main Menu](screenshots/Main_Menu.png)
+
+### Gameplay
+![Gameplay](screenshots/Gameplay.png)
+
+### Boss Battle
+![Boss Battle](screenshots/Boss_Battle.png)
+
+### Spacecraft Shop
+![Spacecraft Shop](screenshots/Ship_Shop.png)
+
 
 ## ▶️ How to Run
 
