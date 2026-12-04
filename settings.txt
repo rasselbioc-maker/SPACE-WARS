@@ -1,3 +1,0 @@
-music=0.98356164
-sfx=0.8520548
-shake=true
