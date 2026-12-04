@@ -1,0 +1,384 @@
+2026-11-19T18:01:05.645968527Z | INFO | DATABASE VALIDATION COMPLETE: 0 pilot records loaded
+2026-11-22T16:05:49.081592100Z | INFO | DATABASE VALIDATION COMPLETE: 0 pilot records loaded
+2026-11-22T16:23:50.730435700Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-22T16:34:19.142914900Z | INFO | DATABASE VALIDATION COMPLETE: 0 pilot records loaded
+2026-11-22T16:39:00.801712100Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-22T16:41:18.935472400Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-24T16:02:26.778739700Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-24T16:10:58.596422Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T16:18:53.404847300Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T16:21:38.336785800Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T16:26:53.960036300Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T16:27:37.543578900Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T16:29:54.126374200Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T16:40:43.426049Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T17:06:56.883016200Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T17:17:42.958840400Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T18:05:30.919678500Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T18:23:20.868225600Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T18:26:31.715654300Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T18:45:27.102453500Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T18:48:12.497494700Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T18:49:15.914038500Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T19:00:16.193591Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T19:02:19.783190700Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T19:10:15.302447900Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T19:14:02.814510100Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T19:17:15.307651500Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T19:18:33.544532800Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T19:22:56.783402900Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T19:39:46.664107500Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T19:47:26.254699Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T19:53:15.493100Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T20:08:56.453638600Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T20:22:48.232673900Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T20:25:59.184808300Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-24T20:32:54.493968800Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-25T07:26:58.269490400Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-26T16:25:07.813150Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-11-26T18:41:05.904441600Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T18:41:07.928433800Z | INFO | Animated background loaded: 66 frames
+2026-11-26T19:24:43.270456100Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T19:24:44.452547800Z | INFO | Animated background loaded: 66 frames
+2026-11-26T19:24:45.881760600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T19:24:45.883753400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T19:24:45.885746400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T19:24:45.888277900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T19:24:45.891266600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T19:24:45.893261600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T19:44:49.357691500Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T19:44:50.945708700Z | INFO | Animated background loaded: 66 frames
+2026-11-26T19:44:52.733540300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T19:44:52.735666100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T19:44:52.736662400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T19:44:52.737658400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T19:44:52.738655Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T19:44:52.740159400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T19:53:56.488505Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T19:53:57.563157600Z | INFO | Animated background loaded: 66 frames
+2026-11-26T19:53:58.943861Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T19:53:58.946405900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T19:53:58.948404900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T19:53:58.950398900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T19:53:58.955382700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T19:53:58.960880800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:11:28.561923900Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:11:29.567786800Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:11:30.939310800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:11:30.940812500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:11:30.942812400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:11:30.945807800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:11:30.947802100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:11:30.950311600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:12:35.711262700Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:12:36.690962100Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:12:37.847244Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:12:37.852216800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:12:37.854219100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:12:37.855285Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:12:37.857283600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:12:37.858281100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:16:33.770291300Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:16:34.540988Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:16:36.170143700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:16:36.172655300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:16:36.174654300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:16:36.175651300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:16:36.176930300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:16:36.181433500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:16:51.425922600Z | Fatal game runtime | java.lang.ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
+2026-11-26T20:17:04.635774100Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:17:05.523659600Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:17:06.629541100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:17:06.630542700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:17:06.634042700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:17:06.638158100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:17:06.640152500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:17:06.641658100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:17:14.697225600Z | Fatal game runtime | java.lang.ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
+2026-11-26T20:17:44.094034200Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:17:45.018526800Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:17:46.364996300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:17:46.366989500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:17:46.367987600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:17:46.370509500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:17:46.372509900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:17:46.374504600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:17:56.181472500Z | Fatal game runtime | java.lang.ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
+2026-11-26T20:19:01.594854800Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:19:03.145743400Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:19:04.412495500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:19:04.415306300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:19:04.417754200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:19:04.419747500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:19:04.422739600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:19:04.425258100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:24:16.837927Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:24:18.100480700Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:24:19.278311300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:24:19.280594800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:24:19.282969100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:24:19.284969600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:24:19.285964600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:24:19.287959Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:31:38.805654800Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:31:39.758340500Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:31:40.813123500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:31:40.814119800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:31:40.816113400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:31:40.817623300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:31:40.819943200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:31:40.824371900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:33:34.862280500Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:33:35.765026900Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:33:36.886825500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:33:36.889157200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:33:36.891157200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:33:36.895667600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:33:36.898681800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:33:36.900675400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:35:39.165952700Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:35:39.940971700Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:35:41.397165700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:35:41.401157200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:35:41.403150300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:35:41.404147700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:35:41.406671100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:35:41.410665800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:48:02.768389600Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:48:04.021917300Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:48:05.718600100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:48:05.720596300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:48:05.723586300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:48:05.725581100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:48:05.726577900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:48:05.729087600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:50:46.667546100Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:50:47.618760300Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:50:49.390509600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:50:49.393630400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:50:49.395095900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:50:49.397622600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:50:49.398620Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:50:49.400771600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T20:56:47.003211400Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T20:56:47.906548200Z | INFO | Animated background loaded: 66 frames
+2026-11-26T20:56:48.948139700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T20:56:48.951671400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T20:56:48.954682Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T20:56:48.955678600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T20:56:48.958006600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T20:56:48.959003900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T21:25:09.017791400Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T21:25:10.623924200Z | INFO | Animated background loaded: 66 frames
+2026-11-26T21:25:12.242250400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T21:25:12.245853800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T21:25:12.247852100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T21:25:12.249845700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T21:25:12.252322200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T21:25:12.255863300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T21:53:01.095381400Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T21:53:02.470959900Z | INFO | Animated background loaded: 66 frames
+2026-11-26T21:53:04.021857700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T21:53:04.022853Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T21:53:04.025034700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T21:53:04.026955300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T21:53:04.028972500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T21:53:04.030971300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T21:58:53.165282300Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T21:58:54.370824600Z | INFO | Animated background loaded: 66 frames
+2026-11-26T21:58:56.084431Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T21:58:56.087933500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T21:58:56.090935400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T21:58:56.093925700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T21:58:56.095920300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T21:58:56.098456500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-26T22:01:18.653875Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-26T22:01:20.053445700Z | INFO | Animated background loaded: 66 frames
+2026-11-26T22:01:21.540618400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-26T22:01:21.542615900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-26T22:01:21.545608500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-26T22:01:21.547600500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-26T22:01:21.550107500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-26T22:01:21.552108700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-29T13:13:27.582581200Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-29T13:13:29.501536500Z | INFO | Animated background loaded: 66 frames
+2026-11-29T13:13:31.538655300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-29T13:13:31.545554100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-29T13:13:31.547306200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-29T13:13:31.549968800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-29T13:13:31.552508100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-29T13:13:31.557988200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-29T13:14:01.322373100Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-29T13:14:02.619838600Z | INFO | Animated background loaded: 66 frames
+2026-11-29T13:14:04.113338Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-29T13:14:04.115694800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-29T13:14:04.117696400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-29T13:14:04.119689800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-29T13:14:04.120787500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-29T13:14:04.123339800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-29T14:32:52.443731500Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-29T14:32:55.133048700Z | INFO | Animated background loaded: 66 frames
+2026-11-29T14:32:57.501629500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-29T14:32:57.503127700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-29T14:32:57.505131Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-29T14:32:57.506127400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-29T14:32:57.507353400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-29T14:32:57.512399400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-29T14:52:05.944836300Z | INFO | Animated background loaded: 66 frames
+2026-11-29T14:52:07.407454800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/galaxy.jpg
+2026-11-29T14:52:07.411946200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/nebula.jpg
+2026-11-29T14:52:07.412964900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/green_nebula.jpg
+2026-11-29T14:52:07.417268200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/golden_galaxy.jpg
+2026-11-29T14:52:07.419262100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/red_nebula.jpg
+2026-11-29T14:52:07.421256500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/deep_space.jpg
+2026-11-29T15:12:21.619825100Z | INFO | Animated background loaded: 66 frames
+2026-11-29T15:12:22.857170400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T15:18:25.863079600Z | INFO | Animated background loaded: 66 frames
+2026-11-29T15:18:27.098771400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T15:37:06.344686100Z | INFO | DATABASE VALIDATION COMPLETE: 0 pilot records loaded
+2026-11-29T15:37:07.571662Z | INFO | Animated background loaded: 66 frames
+2026-11-29T15:37:09.260439900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T16:26:11.157521300Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-29T16:26:12.247249800Z | INFO | Animated background loaded: 66 frames
+2026-11-29T16:26:14.563468500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T16:44:29.130231700Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-29T16:44:30.079408800Z | INFO | Animated background loaded: 66 frames
+2026-11-29T16:44:31.463407100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T16:47:09.021143200Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-29T16:47:10.026149400Z | INFO | Animated background loaded: 66 frames
+2026-11-29T16:47:11.224497700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T16:48:31.699614100Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-29T16:48:32.767920400Z | INFO | Animated background loaded: 66 frames
+2026-11-29T16:48:33.921890500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T16:50:05.436763100Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-29T16:50:06.152305Z | INFO | Animated background loaded: 66 frames
+2026-11-29T16:50:07.439762700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T16:50:56.743804400Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-29T16:50:57.561564900Z | INFO | Animated background loaded: 66 frames
+2026-11-29T16:50:58.781760300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T16:51:21.163403600Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-29T16:51:22.022380100Z | INFO | Animated background loaded: 66 frames
+2026-11-29T16:51:22.596986700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T16:59:04.458194700Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-29T16:59:05.511022600Z | INFO | Animated background loaded: 66 frames
+2026-11-29T16:59:07.832572600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:00:54.421842100Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-29T17:00:55.368365500Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:00:56.553585800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:29:15.477744500Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:29:17.337219500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:37:57.988923200Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:37:59.319691100Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:40:46.560942Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:40:48.041966900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:41:53.159126700Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:41:54.453357600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:47:12.750047300Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:47:14.235742700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:48:39.902744200Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:48:41.018224700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:50:29.198031900Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:50:30.576519200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:51:37.323461400Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:51:38.750551800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:52:34.895032100Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:52:36.097928Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:53:03.320391200Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:53:04.713452600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:54:17.628168600Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:54:18.775686900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:54:58.474005900Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:55:00.007613600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:55:31.037849800Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:55:32.339840400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:56:26.791534500Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:56:28.116015900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T17:57:45.259002800Z | INFO | Animated background loaded: 66 frames
+2026-11-29T17:57:46.636295200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-29T18:09:47.324358200Z | INFO | Animated background loaded: 66 frames
+2026-11-29T18:09:49.553033900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-30T15:45:52.194945400Z | INFO | DATABASE VALIDATION COMPLETE: 0 pilot records loaded
+2026-11-30T15:45:54.308010800Z | INFO | Animated background loaded: 66 frames
+2026-11-30T15:45:55.286535Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-30T15:48:51.577654400Z | INFO | DATABASE VALIDATION COMPLETE: 0 pilot records loaded
+2026-11-30T15:48:52.563312700Z | INFO | Animated background loaded: 66 frames
+2026-11-30T15:48:53.930967400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-30T15:52:55.090514600Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-30T15:52:56.422463400Z | INFO | Animated background loaded: 66 frames
+2026-11-30T15:52:58.004757500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-30T15:54:05.640816100Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-30T15:54:06.948170500Z | INFO | Animated background loaded: 66 frames
+2026-11-30T15:54:08.401373700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-30T17:36:14.878028800Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-30T17:36:17.574504700Z | INFO | Animated background loaded: 66 frames
+2026-11-30T17:36:19.072041Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-30T17:44:38.910433600Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-30T17:44:39.962651Z | INFO | Animated background loaded: 66 frames
+2026-11-30T17:44:42.462984900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-30T18:21:52.662326600Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-30T18:21:53.771815400Z | INFO | Animated background loaded: 66 frames
+2026-11-30T18:21:55.617041500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-30T19:07:57.815395800Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-30T19:07:59.495603700Z | INFO | Animated background loaded: 66 frames
+2026-11-30T19:08:03.119692Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-30T19:23:49.583580200Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-30T19:23:50.827209800Z | INFO | Animated background loaded: 66 frames
+2026-11-30T19:23:53.871258600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-11-30T19:25:09.527010600Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-11-30T19:25:10.373077500Z | INFO | Animated background loaded: 66 frames
+2026-11-30T19:25:11.998492200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T07:28:28.416963500Z | INFO | DATABASE VALIDATION COMPLETE: 1 pilot records loaded
+2026-12-01T07:28:29.145963200Z | INFO | Animated background loaded: 66 frames
+2026-12-01T07:28:29.821962300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:34:17.833853800Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:34:18.542934300Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:34:19.140423200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:37:07.211913700Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:37:07.623033700Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:37:07.990207600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:37:39.879379100Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:37:40.285380600Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:37:40.646379200Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:39:47.755092900Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:39:48.220092900Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:39:48.586093900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:40:13.979288700Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:40:14.414290800Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:40:14.769291500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:40:51.055425200Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:40:51.512416600Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:40:51.878415500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:41:16.112555Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:41:16.560053900Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:41:16.920055300Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:48:09.534044800Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:48:09.949044100Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:48:10.311226500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:50:50.065828500Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:50:50.518548800Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:50:50.879245900Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:52:23.879416500Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:52:24.327417100Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:52:24.685415600Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:53:59.460010200Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:53:59.891007600Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:54:00.252008500Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:55:54.452742400Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:55:54.849742400Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:55:55.216744Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T08:56:24.767485900Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T08:56:25.170359300Z | INFO | Animated background loaded: 66 frames
+2026-12-01T08:56:25.530361400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T09:00:27.159458600Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T09:00:27.565078500Z | INFO | Animated background loaded: 66 frames
+2026-12-01T09:00:27.927079400Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T09:02:01.217227500Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T09:02:01.620228900Z | INFO | Animated background loaded: 66 frames
+2026-12-01T09:02:02.004227700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T09:26:13.417925200Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T09:26:13.957924200Z | INFO | Animated background loaded: 66 frames
+2026-12-01T09:26:14.436253700Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
+2026-12-01T09:30:13.815621100Z | INFO | DATABASE VALIDATION COMPLETE: 2 pilot records loaded
+2026-12-01T09:30:14.266619800Z | INFO | Animated background loaded: 66 frames
+2026-12-01T09:30:14.672620800Z | INFO | ASSET CHECK FAILED: assets/backgrounds/space_bg_frames/frame_%04d.png
