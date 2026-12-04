@@ -23,4 +23,8 @@ build/
 players.txt
 users.txt
 accounts.txt
+
+.data/players.txt
+.data/users.txt
+.data/accounts.txt
   
