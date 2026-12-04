@@ -21,6 +21,7 @@ build/
 
 # Local user database - review before uploading
 data/
+Profiles
 players.txt
 users.txt
 accounts.txt
