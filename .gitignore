@@ -20,11 +20,16 @@ build/
 *.bak
 
 # Local user database - review before uploading
+data/
 players.txt
 users.txt
 accounts.txt
 
-.data/players.txt
-.data/users.txt
-.data/accounts.txt
+#Private configuration
+.env
+
+#Operating System Files
+.DS_Store
+Thumbs.db
+
   
